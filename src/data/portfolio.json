@@ -3,14 +3,14 @@
   "stats": [
     { "value": 2.9, "suffix": "+", "label": "YEARS OF XP" },
     { "value": 6, "suffix": "+", "label": "TECHNOLOGIES" },
-    { "value": 4, "label": "FEATURED BUILDS" },
+    { "value": 3, "label": "FEATURED BUILDS" },
     { "value": 70, "suffix": "%", "label": "PERF GAIN SHIPPED" }
   ],
   "coreSkills": [
     { "name": "Laravel · PHP", "pct": 90, "subtitle": "APIs, Eloquent, Queues" },
-    { "name": "Node.js · Express", "pct": 88, "subtitle": "Services, Caching, Webhooks" },
-    { "name": "React · Next.js", "pct": 84, "subtitle": "SPAs, SSR, performance" },
-    { "name": "TypeScript · JavaScript", "pct": 85, "subtitle": "Types, tooling, Node" }
+    { "name": "Node.js · Express", "pct": 89, "subtitle": "MERN, Caching, Webhooks" },
+    { "name": "React · Next.js", "pct": 86, "subtitle": "SPAs, SSR, React Native" },
+    { "name": "TypeScript · JavaScript", "pct": 87, "subtitle": "Types, tooling, full-stack" }
   ],
   "skillCategories": [
     {
@@ -20,41 +20,41 @@
     },
     {
       "title": "FRAMEWORKS",
-      "count": 7,
-      "skills": ["Laravel", "Node.js", "Express.js", "Next.js", "FastAPI", "React", "Angular"]
+      "count": 8,
+      "skills": ["Laravel", "Node.js", "Express.js", "Next.js", "FastAPI", "React", "React Native / Expo", "Angular"]
     },
     {
       "title": "DATABASES & CACHING",
       "count": 6,
-      "skills": ["PostgreSQL", "MySQL", "Redis", "In-Memory Caching", "MongoDB", "Stampede Protection"]
+      "skills": ["PostgreSQL", "MongoDB", "MySQL", "Redis", "In-Memory Caching", "Stampede Protection"]
     },
     {
       "title": "TOOLS & DEVOPS",
-      "count": 6,
-      "skills": ["Docker", "Git", "AWS S3", "Postman", "CI/CD", "Linux"]
+      "count": 7,
+      "skills": ["Docker", "GitHub Actions", "AWS S3 / ECR / EC2", "Git", "Postman", "CI/CD", "Linux"]
     },
     {
-      "title": "APIS & ARCHITECTURE",
-      "count": 7,
-      "skills": ["Meta WhatsApp API", "Cashfree / KYC", "PDFKit Invoicing", "REST APIs", "Voice AI RAG", "JWT / RBAC", "Async Queues"]
+      "title": "APIS & AI",
+      "count": 8,
+      "skills": ["ONNX / BiRefNet", "Voice AI RAG", "Google Gemini", "Meta WhatsApp API", "Cashfree / KYC", "PDFKit", "REST / Webhooks", "JWT / RBAC"]
     }
   ],
   "projects": [
     {
-      "meta": "/01 — LARAVEL · FULL-STACK",
-      "name": "Whistle",
-      "description": "Demo full-stack platform built for an interview assignment: orthodontic scan and consultation booking with automated clinic dispatch and lead capture.",
-      "tags": ["Laravel", "PHP", "React.JS", "REST API", "Vite"],
-      "liveUrl": "https://whistle-zfch.onrender.com/",
-      "sourceUrl": "https://whistle-zfch.onrender.com/",
-      "visualType": "whistle",
-      "image": "/whistle.png",
-      "previewUrl": "whistle-lunv.onrender.com",
-      "badgeText": "DEMO — WHISTLE",
+      "meta": "/01 — NODE.JS · POSTGRESQL · IOT",
+      "name": "FactoryIQ",
+      "description": "Containerized dashboard for AI-processed CCTV event feeds: stores events as time-series data in PostgreSQL via Knex.js and computes worker productivity metrics.",
+      "tags": ["React.JS", "Node.js", "Express", "PostgreSQL", "Docker", "TypeScript"],
+      "liveUrl": "https://camera-activity-frontend.vercel.app/",
+      "sourceUrl": "https://github.com/suborno251/Camera-Activity-Frontend",
+      "visualType": "factoryiq",
+      "image": "/factoryiq.png",
+      "previewUrl": "camera-activity-frontend.vercel.app",
+      "badgeText": "VERIFIED — FACTORYIQ",
       "highlights": [
-        "Full-Stack Demo Built for Interview Assignment",
-        "Orthodontic 3D Scan & Consultation Booking Flow",
-        "Automated Clinic Dispatch & Lead Capture Pipeline"
+        "Real-Time AI CCTV Event Stream Ingestion Engine",
+        "Containerized PostgreSQL Time-Series Backend via Knex.js",
+        "Automated Worker Productivity Metrics & Telemetry"
       ]
     },
     {
@@ -75,24 +75,7 @@
       ]
     },
     {
-      "meta": "/03 — NODE.JS · POSTGRESQL · IOT",
-      "name": "FactoryIQ",
-      "description": "Containerized dashboard for AI-processed CCTV event feeds: stores events as time-series data in PostgreSQL via Knex.js and computes worker productivity metrics.",
-      "tags": ["React.JS", "Node.js", "Express", "PostgreSQL", "Docker", "TypeScript"],
-      "liveUrl": "https://camera-activity-frontend.vercel.app/",
-      "sourceUrl": "https://github.com/suborno251/Camera-Activity-Frontend",
-      "visualType": "factoryiq",
-      "image": "/factoryiq.png",
-      "previewUrl": "camera-activity-frontend.vercel.app",
-      "badgeText": "VERIFIED — FACTORYIQ",
-      "highlights": [
-        "Real-Time AI CCTV Event Stream Ingestion Engine",
-        "Containerized PostgreSQL Time-Series Backend via Knex.js",
-        "Automated Worker Productivity Metrics & Telemetry"
-      ]
-    },
-    {
-      "meta": "/04 — MULTI-AGENT · ADVERSARIAL CONSENSUS",
+      "meta": "/03 — MULTI-AGENT · ADVERSARIAL CONSENSUS",
       "name": "No-Yes Man",
       "description": "3-stage adversarial multi-agent LLM consensus pipeline where Gemini and DeepSeek debate, critique, and cross-examine assertions to eliminate single-model bias and generate publication-ready consensus.",
       "tags": ["Next.js", "React.js", "Gemini 2.0", "DeepSeek", "Multi-Agent"],
@@ -111,15 +94,28 @@
   ],
   "experiences": [
     {
-      "role": "Software Development Engineer",
-      "company": "Remedio Technologies · Kolkata",
-      "period": "● DEC 2025 — PRESENT",
+      "role": "MERN Stack Engineer",
+      "company": "Cheenta Academy",
+      "period": "● NOV 2026 — PRESENT",
       "isCurrent": true,
       "points": [
-        "Architected an end-to-end Voice AI RAG agent (WebSockets, Deepgram Nova-3 STT, DeepSeek autonomous tool calling, Edge-TTS) cutting lookup latency by 65%; built a FastAPI + Gemini microservice integrated with Laravel/S3 for automated catalog visualization.",
+        "Built an image-to-embroidery platform (FastAPI + React Native/Expo) that converts photos, paintings, logos and text into machine-ready PES/DST stitch files.",
+        "Benchmarked BiRefNet, U²-Net and Gemini for subject cut-out; chose BiRefNet-lite after fine-tuning on DIS5K lowered accuracy (IoU 0.888 → 0.870).",
+        "Exported BiRefNet to ONNX at 640 px, cutting peak memory from ~6.5 GB to ~2.9 GB so it runs on a 4 GB CPU-only AWS instance.",
+        "Set up CI/CD with GitHub Actions, Docker, AWS ECR and EC2, with end-to-end API tests."
+      ],
+      "tags": ["MERN Stack", "FastAPI", "React Native / Expo", "BiRefNet", "ONNX", "Docker", "AWS ECR / EC2", "GitHub Actions"]
+    },
+    {
+      "role": "Software Development Engineer",
+      "company": "Remedio Technologies · Kolkata",
+      "period": "DEC 2025 — OCT 2026",
+      "isCurrent": false,
+      "points": [
         "Designed an in-memory caching engine with TTL, prefix invalidation, and cache stampede protection (inflight request coalescing); eliminated database N+1 query bottlenecks via batched fetching, cutting peak API latency by up to 70%.",
         "Engineered an automated transactional billing pipeline with PDFKit multi-item tax/discount calculations and integrated Meta WhatsApp Cloud API (v21.0) with dynamic templates for instantaneous invoice and document delivery upon payment.",
-        "Built a regulatory KYC onboarding engine integrating PowerAPI and Cashfree (Aadhaar OTP with masked PDF, PAN validation, Bank Penny-Drop); implemented cryptographically secure 6-digit OTP verification and enterprise RBAC."
+        "Built a regulatory KYC onboarding engine integrating PowerAPI and Cashfree (Aadhaar OTP with masked PDF, PAN validation, Bank Penny-Drop); implemented cryptographically secure 6-digit OTP verification and enterprise RBAC.",
+        "Architected an end-to-end Voice AI RAG agent (WebSockets, Deepgram Nova-3 STT, DeepSeek autonomous tool calling, Edge-TTS) cutting lookup latency by 65%; built a FastAPI + Gemini microservice integrated with Laravel/S3 for automated catalog visualization."
       ],
       "tags": ["Voice AI RAG", "Deepgram Nova-3", "DeepSeek", "FastAPI", "Gemini", "In-Memory Caching", "Cache Stampede", "Meta WhatsApp API", "PDFKit", "Cashfree KYC", "Laravel", "WebSockets"]
     },
@@ -131,14 +127,14 @@
       "points": [
         "Developed and maintained 20+ production RESTful APIs in Laravel for an e-commerce logistics platform, implementing Service Layer Architecture and Eloquent ORM to decouple controller business logic and improve maintainability.",
         "Architected asynchronous background processing using Laravel Queues, Jobs, and Redis, scaling concurrent shipment ingestion capacity by 300% and eliminating HTTP request timeout bottlenecks.",
-        "Engineered custom WordPress and WooCommerce payment gateway integrations with Razorpay and Stripe, implementing webhook signature verification and idempotent order state transitions."
+        "Engineered custom payment gateway integrations with Razorpay and Stripe for an e-commerce platform, implementing webhook signature verification and idempotent order state transitions."
       ],
-      "tags": ["Laravel", "Redis", "Queues & Jobs", "Service Layer", "REST API", "Razorpay & Stripe", "WooCommerce", "MySQL"]
+      "tags": ["Laravel", "Redis", "Queues & Jobs", "Service Layer", "REST API", "Razorpay & Stripe", "MySQL"]
     }
   ],
   "bio": [
-    "Full-Stack & Backend Systems Engineer with 2.5+ years of experience building backend services, REST APIs, and GenAI microservices in Node.js/TypeScript, Laravel, Python, and React/Next.js.",
-    "Architected real-time Voice AI RAG agents over WebSockets (Deepgram Nova-3, DeepSeek, Edge-TTS) cutting lookup latency by 65%, an in-memory caching layer with cache stampede protection cutting peak API latency by up to 70%, and transactional pipelines with Meta WhatsApp Cloud API and fintech KYC integrations (Aadhaar/PAN/Penny-Drop).",
-    "Specialized in high-throughput API architecture, resolving database N+1 query bottlenecks, request coalescing, and building resilient distributed systems."
+    "Full-Stack Engineer with 2.9+ years of experience building Node.js/TypeScript backends, Laravel APIs, and React/Next.js applications — currently working in the MERN stack.",
+    "Built caching engines with stampede protection, automated billing, fintech KYC, and Meta WhatsApp Cloud API integrations in production, plus AI features including a WebSocket Voice AI RAG agent, Gemini-based services, and ONNX-optimized BiRefNet inference on CPU-only AWS instances.",
+    "Grew my engineering foundation in Laravel and distributed backend architecture — resolving database N+1 bottlenecks, coalescing inflight requests, and shipping reliable end-to-end systems."
   ]
 }

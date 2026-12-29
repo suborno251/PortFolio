@@ -42,7 +42,7 @@ export default function About({ bio }: AboutProps) {
             </div>
             <div className="fact reveal" style={{ '--d': '.1s' } as CSSProperties}>
               <span className="mono">PRIMARY STACK</span>
-              <strong>Laravel · Node.js</strong>
+              <strong>Laravel · MERN</strong>
             </div>
             <div className="fact reveal" style={{ '--d': '.15s' } as CSSProperties}>
               <span className="mono">STATUS</span>
@@ -51,8 +51,8 @@ export default function About({ bio }: AboutProps) {
             <div className="currently reveal" style={{ '--d': '.2s' } as CSSProperties}>
               <span className="mono">CURRENTLY</span>
               <p>
-                Building Voice AI RAG agents &amp; GenAI image generation tools at <strong>Remedio Technologies</strong> —
-                FastAPI × Gemini automated image pipelines, real-time WebSocket audio streaming, and high-throughput Node.js/Laravel backend systems.
+                Building an image-to-embroidery platform (FastAPI × React Native/Expo) and MERN stack systems at <strong>Cheenta Academy</strong> —
+                ONNX-optimized BiRefNet inference on AWS EC2/ECR with GitHub Actions CI/CD.
               </p>
             </div>
           </div>

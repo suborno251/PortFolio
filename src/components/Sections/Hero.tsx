@@ -20,7 +20,7 @@ export default function Hero({ stats }: HeroProps) {
     const roles = [
       'FULL-STACK DEVELOPER',
       'LARAVEL & NODE.JS GUY',
-      'GENAI MICROSERVICE BUILDER',
+      'MERN & AI INTEGRATIONS',
       'API ARCHITECT',
     ];
     const glyphs = '!<>-_\\/[]{}=+*^?#____';
@@ -148,8 +148,8 @@ export default function Hero({ stats }: HeroProps) {
             <span className="caret" aria-hidden="true"></span>
           </p>
           <p className="hero-desc reveal" style={{ '--d': '.22s' } as CSSProperties}>
-            I build things for the web — reliable Laravel APIs, Node.js services and
-            AI-integrated apps that don't fall over when real users show up.
+            I build things for the web — reliable Laravel &amp; Node.js APIs, MERN stack
+            systems, and AI-integrated apps that don't fall over when real users show up.
           </p>
           <div className="hero-cta reveal" style={{ '--d': '.3s' } as CSSProperties}>
             <a
